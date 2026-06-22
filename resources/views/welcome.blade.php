@@ -152,8 +152,14 @@
                         </ul>
                     </div>
                 </div>
-                <div class="relative">
-                    <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxMjA3fDB8MXxzZWFyY2h8MTF8fGNvbW11bml0eSUyMG1lZXRpbmclMjB2aWxsYWdlfGVufDB8fHx8MTY4NTU5Mjg1Nw&ixlib=rb-4.0.3&q=80&w=1080" alt="Pertemuan Warga Koperasi Desa" class="w-full h-auto object-cover rounded-[32px] shadow-xl">
+                <div class="md:col-span-1">
+    <div class="bg-gray-100 rounded-3xl p-6 shadow-md border border-gray-100 relative">
+
+        <img src="{{ asset('foto.jpeg') }}" alt="Foto Dwi Amelia" class="w-full h-auto object-cover rounded-xl shadow-lg mb-4">
+        <h4 class="font-semibold text-gray-900 text-lg">Pemeriksaan Gratis</h4>
+        <p class="text-sm text-gray-700">Khusus anggota koperasi aktif Kelurahan Merah Putih setiap hari Jumat Legi.</p>
+    </div>
+</div>
                     <div class="absolute -right-8 -bottom-8 w-40 h-40 bg-[#9E4733] rounded-full opacity-20 z-0"></div>
                     <div class="bg-[#12372A] text-white p-8 rounded-2xl space-y-6 shadow-xl relative z-10 -mt-16 mr-8">
                         <h3 class="text-2xl font-bold text-[#ADBC9E]">Visi & Misi Kami</h3>
